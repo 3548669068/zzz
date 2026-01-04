@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>疾风之刃 | 无畏契约Jett全解析 - 游戏博客</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 背景特效 -->
+    <div class="bg-effects">
+        <div class="bg-circle circle-1"></div>
+        <div class="bg-circle circle-2"></div>
+        <div class="bg-circle circle-3"></div>
+    </div>
+
+    <!-- 顶部导航 -->
+    <header class="blog-header">
+        <div class="container">
+            <div class="header-logo">
+                <h1><i class="fas fa-wind"></i> VALORANT 特工档案</h1>
+            </div>
+            <nav class="header-nav">
+                <ul>
+                    <li><a href=" ">特工概览</a ></li>
+                    <li><a href="#abilities">技能解析</a ></li>
+                    <li><a href="#playstyle">玩法攻略</a ></li>
+                    <li><a href="#gallery">精彩截图</a ></li>
+                    <li><a href="#comments">玩家评论</a ></li>
+                </ul>
+            </nav>
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- 博客主体 -->
+    <main class="blog-main">
+        <div class="container">
+            <!-- 封面横幅 -->
+            <section class="hero-banner">
+                <div class="banner-text">
+                    <h2 class="banner-title" id="jettTitle">JETT</h2>
+                    <p class="banner-subtitle">来自韩国的疾风决斗者</p >
+                    <button class="btn animate-title-btn" id="animateTitle">
+                        <i class="fas fa-bolt"></i> 激活标题特效
+                    </button>
+                </div>
+                <div class="banner-img">
+                    
+                    <div class="img-controls">
+                        <button id="rotateBtn"><i class="fas fa-sync-alt"></i></button>
+                        <button id="zoomBtn"><i class="fas fa-search-plus"></i></button>
+                    </div>
+                      <img src="jett.jpg"
+                </div>
+            </section>
+
+            <!-- 特工概览 -->
+            <section class="blog-section" id="overview">
+                <h3 class="section-title"><i class="fas fa-user-circle"></i> 特工概览</h3>
+                <div class="section-content">
+                    <div class="overview-text">
+                        <p>Jett 是《无畏契约》中机动性最强的决斗者之一，凭借风的力量穿梭战场。她的技能组合完美诠释了 <strong>「高风险高回报」</strong> 的战斗理念，熟练掌握后能在团战中完成华丽的收割与撤离。</p >
+                        <p>作为韩国籍特工，Jett 的技能设计融入了东方武学的灵动，<strong>凌空、逐风</strong> 让她拥有无与伦比的位移能力，而终极技能 <strong>匕首风暴</strong> 更是脆皮敌人的噩梦。</p >
+                    </div>
+                    <div class="overview-stats">
+                        <div class="stat-item">
+                            <span class="stat-label">角色定位</span>
+                            <span class="stat-value">决斗者</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">国籍</span>
+                            <span class="stat-value">韩国</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">核心特质</span>
+                            <span class="stat-value">高机动性</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">上手难度</span>
+                            <span class="stat-value">★★★★☆</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 技能解析 -->
+            <section class="blog-section" id="abilities">
+                <h3 class="section-title"><i class="fas fa-fire"></i> 技能解析</h3>
+                <div class="section-content">
+                    <div class="ability-cards">
+                        <div class="ability-card" data-ability="q">
+                            <div class="ability-icon"><i class="fas fa-arrow-up"></i></div>
+                            <h4>凌空 (Q)</h4>
+                            <p class="ability-desc">向上突进，获取高空视野或躲避技能</p >
+                            <p class="ability-cost">免费 | 击杀充能</p >
+                            <button class="btn demo-btn">演示</button>
+                        </div>
+                        <div class="ability-card" data-ability="e">
+                            <div class="ability-icon"><i class="fas fa-forward"></i></div>
+                            <h4>逐风 (E)</h4>
+                            <p class="ability-desc">向移动方向疾冲，可穿墙调整身位</p >
+                            <p class="ability-cost">150 信用点 | 12秒冷却</p >
+                            <button class="btn demo-btn">演示</button>
+                        </div>
+                        <div class="ability-card" data-ability="c">
+                            <div class="ability-icon"><i class="fas fa-cloud"></i></div>
+                            <h4>乘风 (C)</h4>
+                            <p class="ability-desc">投掷烟雾弹，制造视野盲区</p >
+                            <p class="ability-cost">200 信用点 | 2次充能</p >
+                            <button class="btn demo-btn">演示</button>
+                        </div>
+                        <div class="ability-card" data-ability="x">
+                            <div class="ability-icon"><i class="fas fa-fan"></i></div>
+                            <h4>匕首风暴 (X)</h4>
+                            <p class="ability-desc">投掷飞刀，爆头一击必杀，击杀刷新</p >
+                            <p class="ability-cost">7 点终极技能</p >
+                            <button class="btn demo-btn">演示</button>
+                        </div>
+                    </div>
+
+                    <!-- 技能演示区 -->
+                    <div class="ability-demo-area" id="demoArea">
+                        <h4>技能演示台</h4>
+                        <div class="demo-stage">
+                            <div class="demo-jett">J</div>
+                            <div class="demo-target">目标</div>
+                        </div>
+                        <button class="btn reset-demo-btn" id="resetDemo">重置演示</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 玩法攻略 -->
+            <section class="blog-section" id="playstyle">
+                <h3 class="section-title"><i class="fas fa-gamepad"></i> 玩法攻略</h3>
+                <div class="section-content">
+                    <div class="playstyle-tabs">
+                        <div class="tab active" data-tab="attack">进攻技巧</div>
+                        <div class="tab" data-tab="defend">防守技巧</div>
+                        <div class="tab" data-tab="advanced">进阶操作</div>
+                    </div>
+                    <div class="tab-content active" id="attack-content">
+                        <ul>
+                            <li>利用 <strong>凌空+逐风</strong> 快速突脸，打敌人措手不及</li>
+                            <li>进攻时用 <strong>乘风</strong> 封烟，掩护队友下包或推进</li>
+                            <li>匕首风暴优先攻击敌方后排脆皮</li>
+                        </ul>
+                    </div>
+                    <div class="tab-content" id="defend-content">
+                        <ul>
+                            <li>用 <strong>逐风</strong> 快速转点，支援队友防守</li>
+                            <li>在包点关键位置封烟，拖延进攻节奏</li>
+                            <li>利用高机动性绕后，偷袭敌方背身</li>
+                        </ul>
+                    </div>
+                    <div class="tab-content" id="advanced-content">
+                        <ul>
+                            <li><strong>凌空连跳</strong>：凌空+逐风+跳跃，实现超远距离位移</li>
+                            <li><strong>烟雾弹预判</strong>：提前在敌方推进路线封烟，分割战场</li>
+                            <li><strong>匕首甩刀</strong>：利用鼠标甩动，快速切换飞刀目标</li>
+                        </ul>
+                    </div>
+
+                    <!-- 玩家笔记 -->
+                    <div class="player-notes">
+                        <h4><i class="fas fa-edit"></i> 我的笔记</h4>
+                        <textarea id="notesTextarea" placeholder="记录你的Jett玩法心得..."></textarea>
+                        <div class="notes-controls">
+                            <button class="btn" id="saveNotes">保存笔记</button>
+                            <button class="btn" id="clearNotes">清空笔记</button>
+                            <span id="charCount">0/500</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 精彩截图 -->
+            <section class="blog-section" id="gallery">
+                <h3 class="section-title"><i class="fas fa-images"></i> 精彩截图</h3>
+                <div class="section-content">
+                    <div class="gallery-container" id="gallery">
+                        <div class="gallery-item">
+                        <img src="je.jpg" alt="Jett 匕首风暴">
+                            <p class="img-desc">匕首风暴秒杀三人</p >
+                        </div>
+                        <div class="gallery-item">
+                            <img src="j.jpg" alt="Jett 空中击杀">
+                            <p class="img-desc">凌空空中爆头</p >
+                        </div>
+                        <div class="gallery-item">
+                            <img src="tt.png" alt="Jett 逐风突袭">
+                            <p class="img-desc">逐风绕后偷袭</p >
+                        </div>
+                        <div class="gallery-item">
+                            <img src="e.jpg" alt="Jett 烟雾掩护">
+                            <p class="img-desc">乘风封烟撤退</p >
+                        </div>
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="btn" id="prevImg"><i class="fas fa-chevron-left"></i></button>
+                        <button class="btn" id="nextImg"><i class="fas fa-chevron-right"></i></button>
+                        <button class="btn" id="shuffleGallery">随机排序</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 玩家评论 -->
+            <section class="blog-section" id="comments">
+                <h3 class="section-title"><i class="fas fa-comments"></i> 玩家评论</h3>
+                <div class="section-content">
+                    <div class="comment-form">
+                        <h4>发表你的看法</h4>
+                        <input type="text" id="commentName" placeholder="你的昵称" required>
+                        <textarea id="commentContent" placeholder="分享你的Jett玩法经验..." required></textarea>
+                        <button class="btn" id="submitComment">提交评论</button>
+                    </div>
+                    <div class="comments-list" id="commentsList">
+                        <!-- 评论将通过JS动态生成 -->
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="blog-footer">
+        <div class="container">
+            <p>© 2025 VALORANT 特工档案博客 | 本博客仅用于学习交流</p >
+            <div class="footer-links">
+                <button class="btn" id="backToTop"><i class="fas fa-arrow-up"></i> 返回顶部</button>
+                <button class="btn" id="toggleBgEffects"><i class="fas fa-star"></i> 切换背景特效</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 音效资源 -->
+    <audio id="clickSound" src="https://assets.mixkit.co/sfx/preview/mixkit-select-click-1109.mp3" preload="auto">
+    <audio id="hoverSound" src="https://assets.mixkit.co/sfx/preview/mixkit-ui-click-1113.mp3" preload="auto">
+
+    <script src="script.js"></script>
+</body>
+</html>
